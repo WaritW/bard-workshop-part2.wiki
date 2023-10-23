@@ -4,7 +4,7 @@
 |  Google Bard  |   1.0.4   |    ปัญญาประดิษฐ์เชิงสนทนา (Chatbot AI) ที่พัฒนาโดย Google |
 
 ## วิธีดาวน์โหลดและติดตั้ง Google Chrome
-สามารถดาวน์โหลดแบะติดตั้งบนเครื่อง Windows, Mac และ Linux [ดาวน์โหลดและติดตั้งที่นี่](https://support.google.com/chrome/answer/95346?hl=th&co=GENIE.Platform%3DDesktop&oco=0#zippy=%2Cwindows%2Cmac)
+สามารถดาวน์โหลดและติดตั้งบนเครื่อง Windows, Mac และ Linux [ดาวน์โหลดและติดตั้งที่นี่](https://support.google.com/chrome/answer/95346?hl=th&co=GENIE.Platform%3DDesktop&oco=0#zippy=%2Cwindows%2Cmac)
 ## ข้อกำหนดของระบบในการใช้ Chrome
 **Windows**
 
